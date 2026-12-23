@@ -1,6 +1,6 @@
 {
   "name": "react-queryturn",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Debounced React search with abort signals, retry and protection against late results.",
   "license": "MIT",
   "repository": {
