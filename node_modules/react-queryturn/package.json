@@ -1,0 +1,28 @@
+{
+  "name": "react-queryturn",
+  "version": "0.1.0",
+  "description": "Debounced React search with abort signals, retry and protection against late results.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalai7788/react-queryturn.git"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "types": "./index.d.ts",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "jsdom": "^26.0.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  }
+}
